@@ -1,0 +1,273 @@
+[
+  {
+    "name": "Band Squats",
+    "muscle_group": "legs",
+    "equipment": "resistance_bands",
+    "movement_type": "compound",
+    "cues": [
+      "Stand on band with feet shoulder-width apart",
+      "Keep chest up and core engaged",
+      "Sit back into hips, knees tracking over toes",
+      "Drive through heels to return to standing"
+    ],
+    "regressions": [
+      "Chair-assisted squats",
+      "Wall sits",
+      "Box squats"
+    ],
+    "progressions": [
+      "Jump squats",
+      "Single-leg squats",
+      "Pistol squats"
+    ],
+    "common_mistakes": [
+      "Knees caving inward",
+      "Heels lifting off ground",
+      "Leaning too far forward"
+    ]
+  },
+  {
+    "name": "Band Rows",
+    "muscle_group": "back",
+    "equipment": "resistance_bands",
+    "movement_type": "compound",
+    "cues": [
+      "Anchor band at chest height",
+      "Hold handles with arms extended",
+      "Pull elbows back, squeezing shoulder blades",
+      "Control the return to starting position"
+    ],
+    "regressions": [
+      "Seated rows",
+      "Doorway rows",
+      "Assisted rows"
+    ],
+    "progressions": [
+      "Single-arm rows",
+      "Wide-grip rows",
+      "Rear delt rows"
+    ],
+    "common_mistakes": [
+      "Using momentum instead of muscle",
+      "Shrugging shoulders",
+      "Not squeezing shoulder blades"
+    ]
+  },
+  {
+    "name": "Band Chest Press",
+    "muscle_group": "chest",
+    "equipment": "resistance_bands",
+    "movement_type": "compound",
+    "cues": [
+      "Anchor band behind you at chest height",
+      "Hold handles at chest level",
+      "Press forward and slightly together",
+      "Squeeze chest at the peak"
+    ],
+    "regressions": [
+      "Wall push-ups",
+      "Incline push-ups",
+      "Knee push-ups"
+    ],
+    "progressions": [
+      "Single-arm press",
+      "Decline press",
+      "Chest fly"
+    ],
+    "common_mistakes": [
+      "Arching back excessively",
+      "Not controlling the eccentric",
+      "Flaring elbows too wide"
+    ]
+  },
+  {
+    "name": "Band Deadlifts",
+    "muscle_group": "back",
+    "equipment": "resistance_bands",
+    "movement_type": "compound",
+    "cues": [
+      "Stand on band with feet hip-width apart",
+      "Hinge at hips, keeping back straight",
+      "Drive hips forward to return to standing",
+      "Squeeze glutes at the top"
+    ],
+    "regressions": [
+      "RDL with light band",
+      "Good mornings",
+      "Hip hinges"
+    ],
+    "progressions": [
+      "Single-leg deadlifts",
+      "Stiff-leg deadlifts",
+      "Sumo deadlifts"
+    ],
+    "common_mistakes": [
+      "Rounding the back",
+      "Using too much weight",
+      "Not engaging core"
+    ]
+  },
+  {
+    "name": "Push-ups",
+    "muscle_group": "chest",
+    "equipment": "bodyweight",
+    "movement_type": "compound",
+    "cues": [
+      "Hands slightly wider than shoulders",
+      "Keep body in straight line",
+      "Lower chest to ground",
+      "Push up to starting position"
+    ],
+    "regressions": [
+      "Knee push-ups",
+      "Wall push-ups",
+      "Incline push-ups"
+    ],
+    "progressions": [
+      "Diamond push-ups",
+      "Archer push-ups",
+      "One-arm push-ups"
+    ],
+    "common_mistakes": [
+      "Sagging hips",
+      "Flaring elbows",
+      "Not full range of motion"
+    ]
+  },
+  {
+    "name": "Bodyweight Squats",
+    "muscle_group": "legs",
+    "equipment": "bodyweight",
+    "movement_type": "compound",
+    "cues": [
+      "Feet shoulder-width apart",
+      "Sit back into hips",
+      "Keep knees tracking over toes",
+      "Drive through heels to stand"
+    ],
+    "regressions": [
+      "Chair squats",
+      "Assisted squats",
+      "Box squats"
+    ],
+    "progressions": [
+      "Jump squats",
+      "Single-leg squats",
+      "Pistol squats"
+    ],
+    "common_mistakes": [
+      "Knees caving inward",
+      "Not going deep enough",
+      "Heels lifting off ground"
+    ]
+  },
+  {
+    "name": "Plank",
+    "muscle_group": "core",
+    "equipment": "bodyweight",
+    "movement_type": "isolation",
+    "cues": [
+      "Forearms on ground, body straight",
+      "Engage core and glutes",
+      "Breathe normally",
+      "Hold position without sagging"
+    ],
+    "regressions": [
+      "Knee plank",
+      "Wall plank",
+      "Elevated plank"
+    ],
+    "progressions": [
+      "Side plank",
+      "Plank with leg lift",
+      "Plank up-downs"
+    ],
+    "common_mistakes": [
+      "Sagging hips",
+      "Holding breath",
+      "Looking up"
+    ]
+  },
+  {
+    "name": "Band Bicep Curls",
+    "muscle_group": "arms",
+    "equipment": "resistance_bands",
+    "movement_type": "isolation",
+    "cues": [
+      "Stand on band with feet hip-width apart",
+      "Hold handles with arms at sides",
+      "Curl hands up to shoulders",
+      "Squeeze biceps at the top"
+    ],
+    "regressions": [
+      "Light resistance",
+      "Seated curls",
+      "Concentration curls"
+    ],
+    "progressions": [
+      "Single-arm curls",
+      "Hammer curls",
+      "21s"
+    ],
+    "common_mistakes": [
+      "Swinging the weight",
+      "Not controlling the eccentric",
+      "Using too much momentum"
+    ]
+  },
+  {
+    "name": "Band Tricep Extensions",
+    "muscle_group": "arms",
+    "equipment": "resistance_bands",
+    "movement_type": "isolation",
+    "cues": [
+      "Anchor band overhead",
+      "Hold handle with both hands",
+      "Extend arms down",
+      "Squeeze triceps at the bottom"
+    ],
+    "regressions": [
+      "Light resistance",
+      "Seated extensions",
+      "Assisted extensions"
+    ],
+    "progressions": [
+      "Single-arm extensions",
+      "Overhead extensions",
+      "Dips"
+    ],
+    "common_mistakes": [
+      "Flaring elbows",
+      "Not full range of motion",
+      "Using momentum"
+    ]
+  },
+  {
+    "name": "Band Lateral Raises",
+    "muscle_group": "shoulders",
+    "equipment": "resistance_bands",
+    "movement_type": "isolation",
+    "cues": [
+      "Stand on band with feet hip-width apart",
+      "Hold handles at sides",
+      "Raise arms out to sides",
+      "Lift to shoulder height"
+    ],
+    "regressions": [
+      "Light resistance",
+      "Seated raises",
+      "Assisted raises"
+    ],
+    "progressions": [
+      "Single-arm raises",
+      "Front raises",
+      "Rear delt raises"
+    ],
+    "common_mistakes": [
+      "Using too much weight",
+      "Shrugging shoulders",
+      "Not controlling the descent"
+    ]
+  }
+]
+

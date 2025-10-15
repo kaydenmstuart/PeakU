@@ -1,0 +1,50 @@
+{
+  "profiles": [
+    {
+      "user_id": "demo_user_1",
+      "goal": "strength_maintenance",
+      "experience": "intermediate",
+      "equipment": ["resistance_bands"],
+      "time_available_minutes": 25,
+      "constraints": ["knee_soreness"],
+      "timezone": "UTC",
+      "preferences": {
+        "workout_times": ["evening"],
+        "preferred_days": ["monday", "wednesday", "friday"],
+        "dietary_restrictions": [],
+        "fitness_level": "intermediate"
+      }
+    },
+    {
+      "user_id": "demo_user_2",
+      "goal": "fat_loss",
+      "experience": "beginner",
+      "equipment": ["bodyweight"],
+      "time_available_minutes": 20,
+      "constraints": [],
+      "timezone": "America/New_York",
+      "preferences": {
+        "workout_times": ["morning"],
+        "preferred_days": ["monday", "wednesday", "friday", "sunday"],
+        "dietary_restrictions": ["vegetarian"],
+        "fitness_level": "beginner"
+      }
+    },
+    {
+      "user_id": "demo_user_3",
+      "goal": "muscle_gain",
+      "experience": "advanced",
+      "equipment": ["resistance_bands", "dumbbells"],
+      "time_available_minutes": 45,
+      "constraints": ["back_issues"],
+      "timezone": "America/Los_Angeles",
+      "preferences": {
+        "workout_times": ["evening"],
+        "preferred_days": ["monday", "tuesday", "thursday", "friday"],
+        "dietary_restrictions": [],
+        "fitness_level": "advanced"
+      }
+    }
+  ]
+}
+

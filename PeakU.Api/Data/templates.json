@@ -1,0 +1,242 @@
+{
+  "workout_templates": [
+    {
+      "name": "Full Body Strength (Bands)",
+      "goal": "strength",
+      "equipment": ["resistance_bands"],
+      "duration_minutes": 25,
+      "experience_level": "intermediate",
+      "exercises": [
+        {
+          "name": "Band Squats",
+          "sets": 3,
+          "reps": "12-15",
+          "rest_seconds": 60,
+          "rpe": 7
+        },
+        {
+          "name": "Band Rows",
+          "sets": 3,
+          "reps": "10-12",
+          "rest_seconds": 60,
+          "rpe": 7
+        },
+        {
+          "name": "Band Chest Press",
+          "sets": 3,
+          "reps": "10-12",
+          "rest_seconds": 60,
+          "rpe": 7
+        },
+        {
+          "name": "Band Deadlifts",
+          "sets": 3,
+          "reps": "8-10",
+          "rest_seconds": 90,
+          "rpe": 8
+        }
+      ]
+    },
+    {
+      "name": "Bodyweight Circuit",
+      "goal": "endurance",
+      "equipment": ["bodyweight"],
+      "duration_minutes": 20,
+      "experience_level": "beginner",
+      "exercises": [
+        {
+          "name": "Bodyweight Squats",
+          "sets": 3,
+          "reps": "15-20",
+          "rest_seconds": 45,
+          "rpe": 6
+        },
+        {
+          "name": "Push-ups",
+          "sets": 3,
+          "reps": "8-12",
+          "rest_seconds": 45,
+          "rpe": 7
+        },
+        {
+          "name": "Plank",
+          "sets": 3,
+          "reps": "30-45 seconds",
+          "rest_seconds": 45,
+          "rpe": 7
+        }
+      ]
+    },
+    {
+      "name": "Upper Body Focus (Bands)",
+      "goal": "muscle_gain",
+      "equipment": ["resistance_bands"],
+      "duration_minutes": 30,
+      "experience_level": "intermediate",
+      "exercises": [
+        {
+          "name": "Band Chest Press",
+          "sets": 4,
+          "reps": "10-12",
+          "rest_seconds": 75,
+          "rpe": 8
+        },
+        {
+          "name": "Band Rows",
+          "sets": 4,
+          "reps": "10-12",
+          "rest_seconds": 75,
+          "rpe": 8
+        },
+        {
+          "name": "Band Lateral Raises",
+          "sets": 3,
+          "reps": "12-15",
+          "rest_seconds": 60,
+          "rpe": 7
+        },
+        {
+          "name": "Band Bicep Curls",
+          "sets": 3,
+          "reps": "12-15",
+          "rest_seconds": 60,
+          "rpe": 7
+        },
+        {
+          "name": "Band Tricep Extensions",
+          "sets": 3,
+          "reps": "12-15",
+          "rest_seconds": 60,
+          "rpe": 7
+        }
+      ]
+    }
+  ],
+  "nutrition_templates": [
+    {
+      "name": "High Protein Meal",
+      "calories": 500,
+      "macros": {
+        "protein": 45,
+        "carbs": 25,
+        "fat": 18
+      },
+      "prep_time": "15min",
+      "ingredients": [
+        "6oz grilled chicken breast",
+        "1 cup quinoa",
+        "Mixed vegetables",
+        "Olive oil dressing"
+      ],
+      "instructions": [
+        "Season chicken breast with herbs and grill for 6-7 minutes per side",
+        "Cook quinoa according to package directions",
+        "Steam mixed vegetables until tender",
+        "Drizzle with olive oil and herbs"
+      ]
+    },
+    {
+      "name": "Quick Protein Smoothie",
+      "calories": 320,
+      "macros": {
+        "protein": 25,
+        "carbs": 35,
+        "fat": 8
+      },
+      "prep_time": "5min",
+      "ingredients": [
+        "1 scoop protein powder",
+        "1 banana",
+        "1 cup almond milk",
+        "1 tbsp peanut butter"
+      ],
+      "instructions": [
+        "Add all ingredients to blender",
+        "Blend until smooth",
+        "Add ice if desired"
+      ]
+    },
+    {
+      "name": "Balanced Dinner Bowl",
+      "calories": 450,
+      "macros": {
+        "protein": 30,
+        "carbs": 40,
+        "fat": 20
+      },
+      "prep_time": "20min",
+      "ingredients": [
+        "5oz salmon fillet",
+        "1/2 cup brown rice",
+        "Mixed greens",
+        "Avocado slices",
+        "Cherry tomatoes"
+      ],
+      "instructions": [
+        "Season salmon and bake at 400°F for 12-15 minutes",
+        "Cook brown rice according to package directions",
+        "Assemble bowl with greens, rice, and vegetables",
+        "Top with cooked salmon and avocado"
+      ]
+    }
+  ],
+  "schedule_templates": [
+    {
+      "name": "3-Day Split",
+      "days_per_week": 3,
+      "preferred_days": ["monday", "wednesday", "friday"],
+      "duration_minutes": 30,
+      "time_slots": [
+        {
+          "day": "monday",
+          "time": "18:00",
+          "workout_type": "upper_body"
+        },
+        {
+          "day": "wednesday",
+          "time": "18:00",
+          "workout_type": "lower_body"
+        },
+        {
+          "day": "friday",
+          "time": "18:00",
+          "workout_type": "full_body"
+        }
+      ]
+    },
+    {
+      "name": "5-Day Beginner",
+      "days_per_week": 5,
+      "preferred_days": ["monday", "tuesday", "wednesday", "thursday", "friday"],
+      "duration_minutes": 20,
+      "time_slots": [
+        {
+          "day": "monday",
+          "time": "07:00",
+          "workout_type": "cardio"
+        },
+        {
+          "day": "tuesday",
+          "time": "07:00",
+          "workout_type": "strength"
+        },
+        {
+          "day": "wednesday",
+          "time": "07:00",
+          "workout_type": "cardio"
+        },
+        {
+          "day": "thursday",
+          "time": "07:00",
+          "workout_type": "strength"
+        },
+        {
+          "day": "friday",
+          "time": "07:00",
+          "workout_type": "flexibility"
+        }
+      ]
+    }
+  ]
+}
+
